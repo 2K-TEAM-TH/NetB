@@ -1,7 +1,7 @@
 {
-  "versionCode": 500,
+  "versionCode": 200000500,
   "versionName": "5.0.0",
-  "apkUrl": "https://github.com/2K-TEAM-TH/NetB/releases/download/v5.0.0/Netblix_5.0.0.apk",
-  "changelog": "• อัปเดตลิงก์เซิร์ฟเวอร์หลัก \n• ปรับปรุงการเล่นวิดีโอบนกล่อง Android TV",
+  "apkUrl": "https://github.com/2K-TEAM-TH/NetB/releases/download/v.5.0.0/Netblix_5.0.0.apk",
+  "changelog": "- อัปเดตเวอร์ชันใหม่ 5.0.0\n- ปรับปรุงความเสถียรและแก้ไขบั๊ก",
   "forceUpdate": false
 }
