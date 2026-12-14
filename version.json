@@ -1,7 +1,7 @@
 {
-  "versionCode": 200000500,
-  "versionName": "5.0.0",
-  "apkUrl": "https://github.com/2K-TEAM-TH/NetB/releases/download/v.5.0.0/Netblix_5.0.0.apk",
-  "changelog": "- อัปเดตเวอร์ชันใหม่ 5.0.0\n- ปรับปรุงความเสถียรและแก้ไขบั๊ก",
+  "versionCode": 200000501,
+  "versionName": "5.0.1",
+  "apkUrl": "https://github.com/2K-TEAM-TH/NetB/releases/download/v.5.0.1/Netblix_5.0.1.apk",
+  "changelog": "- อัปเดตเวอร์ชันใหม่ 5.0.1\n- ปรับปรุงความเสถียรและแก้ไขบั๊ก",
   "forceUpdate": false
 }
